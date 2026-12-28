@@ -1,0 +1,308 @@
+{
+  "hook": [
+    {
+      "file": "voice/hook-1.wav",
+      "text": "同样是用 AI 做视频，有人做出来像发布会，有人做出来就像录屏 PPT。",
+      "durationSec": 8.398,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "同样是用 AI 做视频",
+          "startSec": 0.0,
+          "endSec": 2.128
+        },
+        {
+          "text": "有人做出来像发布会",
+          "startSec": 2.128,
+          "endSec": 4.44
+        },
+        {
+          "text": "有人做出来就像录屏 PPT",
+          "startSec": 4.44,
+          "endSec": 8.398
+        }
+      ]
+    },
+    {
+      "file": "voice/hook-2.wav",
+      "text": "其实差距真不在工具，而是很多人顺手跳过了四个细节。",
+      "durationSec": 5.451,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "其实差距真不在工具",
+          "startSec": 0.0,
+          "endSec": 2.168
+        },
+        {
+          "text": "而是很多人顺手跳过了四个细节",
+          "startSec": 2.168,
+          "endSec": 5.451
+        }
+      ]
+    }
+  ],
+  "all-lit": [
+    {
+      "file": "voice/all-lit-1.wav",
+      "text": "第一个问题是整屏一次全亮，观众两秒扫完就直接划走了。",
+      "durationSec": 5.671,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "第一个问题是整屏一次全亮",
+          "startSec": 0.0,
+          "endSec": 2.78
+        },
+        {
+          "text": "观众两秒扫完就直接划走了",
+          "startSec": 2.78,
+          "endSec": 5.671
+        }
+      ]
+    },
+    {
+      "file": "voice/all-lit-2.wav",
+      "text": "不如跟着口播逐条入场，当前讲的这条全亮，看过的自动暗下去。",
+      "durationSec": 6.445,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "不如跟着口播逐条入场",
+          "startSec": 0.0,
+          "endSec": 2.34
+        },
+        {
+          "text": "当前讲的这条全亮",
+          "startSec": 2.34,
+          "endSec": 4.548
+        },
+        {
+          "text": "看过的自动暗下去",
+          "startSec": 4.548,
+          "endSec": 6.445
+        }
+      ]
+    }
+  ],
+  "hard-cut": [
+    {
+      "file": "voice/hard-cut-1.wav",
+      "text": "第二个坑是场景硬切，上一页突然闪没了，注意力很容易跟着断掉。",
+      "durationSec": 6.484,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "第二个坑是场景硬切",
+          "startSec": 0.0,
+          "endSec": 2.2
+        },
+        {
+          "text": "上一页突然闪没了",
+          "startSec": 2.2,
+          "endSec": 4.22
+        },
+        {
+          "text": "注意力很容易跟着断掉",
+          "startSec": 4.22,
+          "endSec": 6.484
+        }
+      ]
+    },
+    {
+      "file": "voice/hard-cut-2.wav",
+      "text": "其实不用搞花哨特效，只要半秒淡入轻滑，画面就能稳稳接住下一句。",
+      "durationSec": 6.925,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "其实不用搞花哨特效",
+          "startSec": 0.0,
+          "endSec": 2.24
+        },
+        {
+          "text": "只要半秒淡入轻滑",
+          "startSec": 2.24,
+          "endSec": 4.324
+        },
+        {
+          "text": "画面就能稳稳接住下一句",
+          "startSec": 4.324,
+          "endSec": 6.925
+        }
+      ]
+    }
+  ],
+  "slow-open": [
+    {
+      "file": "voice/slow-open-1.wav",
+      "text": "第三个是开场太慢，现在大家划视频都很快，前三秒没钩子人就走了。",
+      "durationSec": 7.064,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "第三个是开场太慢",
+          "startSec": 0.0,
+          "endSec": 1.988
+        },
+        {
+          "text": "现在大家划视频都很快",
+          "startSec": 1.988,
+          "endSec": 4.648
+        },
+        {
+          "text": "前三秒没钩子人就走了",
+          "startSec": 4.648,
+          "endSec": 7.064
+        }
+      ]
+    },
+    {
+      "file": "voice/slow-open-2.wav",
+      "text": "别先做自我介绍，把最有冲击力的一句顶到第一屏，先留住人再慢慢讲。",
+      "durationSec": 7.13,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "别先做自我介绍",
+          "startSec": 0.0,
+          "endSec": 1.8
+        },
+        {
+          "text": "把最有冲击力的一句顶到第一屏",
+          "startSec": 1.8,
+          "endSec": 5.008
+        },
+        {
+          "text": "先留住人再慢慢讲",
+          "startSec": 5.008,
+          "endSec": 7.13
+        }
+      ]
+    }
+  ],
+  "dry": [
+    {
+      "file": "voice/dry-1.wav",
+      "text": "你听现在背景乐一停，整个画面是不是立刻干巴巴的？",
+      "durationSec": 5.034,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "你听现在背景乐一停",
+          "startSec": 0.0,
+          "endSec": 2.2
+        },
+        {
+          "text": "整个画面是不是立刻干巴巴的？",
+          "startSec": 2.2,
+          "endSec": 5.034
+        }
+      ]
+    },
+    {
+      "file": "voice/dry-2.wav",
+      "text": "其实只要铺一层轻轻的底乐，人声一出来自动压低，不抢戏，氛围一下就撑住了。",
+      "durationSec": 7.843,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "其实只要铺一层轻轻的底乐",
+          "startSec": 0.0,
+          "endSec": 2.768
+        },
+        {
+          "text": "人声一出来自动压低",
+          "startSec": 2.768,
+          "endSec": 4.84
+        },
+        {
+          "text": "不抢戏",
+          "startSec": 4.84,
+          "endSec": 5.924
+        },
+        {
+          "text": "氛围一下就撑住了",
+          "startSec": 5.924,
+          "endSec": 7.843
+        }
+      ]
+    }
+  ],
+  "method": [
+    {
+      "file": "voice/method-1.wav",
+      "text": "把文案放进分镜里，动效放进组件里。",
+      "durationSec": 3.74,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "把文案放进分镜里",
+          "startSec": 0.0,
+          "endSec": 1.848
+        },
+        {
+          "text": "动效放进组件里",
+          "startSec": 1.848,
+          "endSec": 3.74
+        }
+      ]
+    },
+    {
+      "file": "voice/method-2.wav",
+      "text": "配色和字体放进主题里，以后哪儿不满意改哪儿。",
+      "durationSec": 4.392,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "配色和字体放进主题里",
+          "startSec": 0.0,
+          "endSec": 2.416
+        },
+        {
+          "text": "以后哪儿不满意改哪儿",
+          "startSec": 2.416,
+          "endSec": 4.392
+        }
+      ]
+    }
+  ],
+  "close": [
+    {
+      "file": "voice/close-1.wav",
+      "text": "把这套模板调顺一次，后面你每做一支新视频，都能直接复用这份质感。",
+      "durationSec": 7.107,
+      "voice": "Tingting",
+      "rate": "185",
+      "cues": [
+        {
+          "text": "把这套模板调顺一次",
+          "startSec": 0.0,
+          "endSec": 2.16
+        },
+        {
+          "text": "后面你每做一支新视频",
+          "startSec": 2.16,
+          "endSec": 4.748
+        },
+        {
+          "text": "都能直接复用这份质感",
+          "startSec": 4.748,
+          "endSec": 7.107
+        }
+      ]
+    }
+  ]
+}
